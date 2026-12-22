@@ -1,1 +1,10 @@
 .env
+
+# Personal practice files and notes: kept locally, not shared on GitHub
+loop_practice.py
+list_in_csv_practice.py
+practice.csv
+read_csvs.py
+profile_csvs.py
+data/raw/movies_csv/
+words.md
