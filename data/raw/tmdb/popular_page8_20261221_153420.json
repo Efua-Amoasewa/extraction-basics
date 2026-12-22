@@ -1,0 +1,422 @@
+{
+    "page": 8,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+            "genre_ids": [
+                9648,
+                53
+            ],
+            "id": 1283515,
+            "title": "Verity",
+            "original_language": "en",
+            "original_title": "Verity",
+            "overview": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
+            "popularity": 28.067,
+            "poster_path": "/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+            "release_date": "2026-09-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.948,
+            "vote_count": 898
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 240,
+            "title": "The Godfather Part II",
+            "original_language": "en",
+            "original_title": "The Godfather Part II",
+            "overview": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
+            "popularity": 25.9266,
+            "poster_path": "/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+            "release_date": "1974-12-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.575,
+            "vote_count": 14786
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+            "genre_ids": [
+                28,
+                53,
+                878
+            ],
+            "id": 280,
+            "title": "Terminator 2: Judgment Day",
+            "original_language": "en",
+            "original_title": "Terminator 2: Judgment Day",
+            "overview": "Ten years after the events of the original, a reprogrammed T-800 is sent back in time to protect young John Connor from the shape-shifting T-1000. Together with his mother Sarah, he fights to stop Skynet from triggering a nuclear apocalypse.",
+            "popularity": 27.0783,
+            "poster_path": "/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+            "release_date": "1991-07-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.2,
+            "vote_count": 15396
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+            "genre_ids": [
+                28,
+                18
+            ],
+            "id": 361743,
+            "title": "Top Gun: Maverick",
+            "original_language": "en",
+            "original_title": "Top Gun: Maverick",
+            "overview": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen.",
+            "popularity": 26.6911,
+            "poster_path": "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+            "release_date": "2022-05-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.152,
+            "vote_count": 12085
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+            "genre_ids": [
+                28,
+                18,
+                12
+            ],
+            "id": 98,
+            "title": "Gladiator",
+            "original_language": "en",
+            "original_title": "Gladiator",
+            "overview": "After the death of Emperor Marcus Aurelius, his devious son takes power and demotes Maximus, one of Rome's most capable generals who Marcus preferred. Eventually, Maximus is forced to become a gladiator and battle to the death against other men for the amusement of paying audiences.",
+            "popularity": 25.8667,
+            "poster_path": "/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+            "release_date": "2000-05-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.235,
+            "vote_count": 22116
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg",
+            "genre_ids": [
+                12,
+                14
+            ],
+            "id": 672,
+            "title": "Harry Potter and the Chamber of Secrets",
+            "original_language": "en",
+            "original_title": "Harry Potter and the Chamber of Secrets",
+            "overview": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage.",
+            "popularity": 25.4765,
+            "poster_path": "/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
+            "release_date": "2002-11-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.708,
+            "vote_count": 24581
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
+            "genre_ids": [
+                28,
+                12,
+                878
+            ],
+            "id": 284054,
+            "title": "Black Panther",
+            "original_language": "en",
+            "original_title": "Black Panther",
+            "overview": "King T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new leader. However, T'Challa soon finds that he is challenged for the throne by factions within his own country as well as without. Using powers reserved to Wakandan kings, T'Challa assumes the Black Panther mantle to join with ex-girlfriend Nakia, the queen-mother, his princess-kid sister, members of the Dora Milaje (the Wakandan 'special forces') and an American secret agent, to prevent Wakanda from being dragged into a world war.",
+            "popularity": 26.4904,
+            "poster_path": "/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+            "release_date": "2018-02-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.357,
+            "vote_count": 24441
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
+            "genre_ids": [
+                27,
+                28,
+                53
+            ],
+            "id": 1233413,
+            "title": "Sinners",
+            "original_language": "en",
+            "original_title": "Sinners",
+            "overview": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+            "popularity": 25.403,
+            "poster_path": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+            "release_date": "2025-04-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.525,
+            "vote_count": 5784
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+            "genre_ids": [
+                35,
+                12,
+                14
+            ],
+            "id": 346698,
+            "title": "Barbie",
+            "original_language": "en",
+            "original_title": "Barbie",
+            "overview": "Barbie and Ken are having the time of their lives in the colorful and seemingly perfect world of Barbie Land. However, when they get a chance to go to the real world, they soon discover the joys and perils of living among humans.",
+            "popularity": 27.1022,
+            "poster_path": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+            "release_date": "2023-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.9,
+            "vote_count": 12011
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
+            "genre_ids": [
+                12,
+                14
+            ],
+            "id": 673,
+            "title": "Harry Potter and the Prisoner of Azkaban",
+            "original_language": "en",
+            "original_title": "Harry Potter and the Prisoner of Azkaban",
+            "overview": "Year three at Hogwarts means new fun and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all.",
+            "popularity": 26.3336,
+            "poster_path": "/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
+            "release_date": "2004-05-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.013,
+            "vote_count": 24182
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
+            "genre_ids": [
+                80,
+                53,
+                18
+            ],
+            "id": 475557,
+            "title": "Joker",
+            "original_language": "en",
+            "original_title": "Joker",
+            "overview": "During the 1980s, a failed stand-up comedian is driven insane and turns to a life of crime and chaos in Gotham City while becoming an infamous psychopathic crime figure.",
+            "popularity": 26.9444,
+            "poster_path": "/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+            "release_date": "2019-10-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.11,
+            "vote_count": 28944
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oz4U9eA6ilYf1tyiVuGmkftdLac.jpg",
+            "genre_ids": [
+                18,
+                10749,
+                53
+            ],
+            "id": 1010581,
+            "title": "My Fault",
+            "original_language": "es",
+            "original_title": "Culpa mía",
+            "overview": "Noah must leave her city, boyfriend, and friends to move into William Leister's mansion, the flashy and wealthy husband of her mother Rafaela. As a proud and independent 17 year old, Noah resists living in a mansion surrounded by luxury. However, it is there where she meets Nick, her new stepbrother, and the clash of their strong personalities becomes evident from the very beginning.",
+            "popularity": 24.0497,
+            "poster_path": "/w46Vw536HwNnEzOa7J24YH9DPRS.jpg",
+            "release_date": "2023-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.71,
+            "vote_count": 4258
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+            "genre_ids": [
+                28,
+                35
+            ],
+            "id": 1078446,
+            "title": "Violent Night 2",
+            "original_language": "en",
+            "original_title": "Violent Night 2",
+            "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+            "popularity": 24.3486,
+            "poster_path": "/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+            "release_date": "2026-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.076,
+            "vote_count": 99
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+            "genre_ids": [
+                16,
+                35,
+                14,
+                12,
+                10751
+            ],
+            "id": 808,
+            "title": "Shrek",
+            "original_language": "en",
+            "original_title": "Shrek",
+            "overview": "It ain't easy bein' green -- especially if you're a likable (albeit smelly) ogre named Shrek. On a mission to retrieve a gorgeous princess from the clutches of a fire-breathing dragon, Shrek teams up with an unlikely compatriot -- a wisecracking donkey.",
+            "popularity": 25.2502,
+            "poster_path": "/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
+            "release_date": "2001-05-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.782,
+            "vote_count": 19784
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                878
+            ],
+            "id": 1124,
+            "title": "The Prestige",
+            "original_language": "en",
+            "original_title": "The Prestige",
+            "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
+            "popularity": 25.4184,
+            "poster_path": "/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+            "release_date": "2006-10-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.213,
+            "vote_count": 18694
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 37165,
+            "title": "The Truman Show",
+            "original_language": "en",
+            "original_title": "The Truman Show",
+            "overview": "In a picture-perfect seaside town, an insurance salesman begins to realize that his entire existence may be staged and observed by a vast unseen audience as part of a long-running real-time reality TV show.",
+            "popularity": 24.9982,
+            "poster_path": "/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
+            "release_date": "1998-06-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.2,
+            "vote_count": 21466
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+            "genre_ids": [
+                10751,
+                16,
+                10402,
+                12
+            ],
+            "id": 354912,
+            "title": "Coco",
+            "original_language": "en",
+            "original_title": "Coco",
+            "overview": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history.",
+            "popularity": 26.1849,
+            "poster_path": "/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+            "release_date": "2017-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.206,
+            "vote_count": 22052
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+            "genre_ids": [
+                27,
+                878
+            ],
+            "id": 348,
+            "title": "Alien",
+            "original_language": "en",
+            "original_title": "Alien",
+            "overview": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+            "popularity": 25.9068,
+            "poster_path": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+            "release_date": "1979-05-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.2,
+            "vote_count": 17345
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ApVDOyCTBPtPszRYSeD7mz5Pz3n.jpg",
+            "genre_ids": [
+                14,
+                12,
+                28
+            ],
+            "id": 1090869,
+            "title": "The Lord of the Rings: The Hunt for Gollum",
+            "original_language": "en",
+            "original_title": "The Lord of the Rings: The Hunt for Gollum",
+            "overview": "Set between The Hobbit and The Lord of the Rings trilogies, Strider and Gandalf search for the corrupted Hobbit Gollum to learn more information about Bilbo Baggins' ring.",
+            "popularity": 22.7269,
+            "poster_path": "/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg",
+            "release_date": "2027-12-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/83H0C66AcvkwpG2738VCTHMY9uv.jpg",
+            "genre_ids": [
+                28,
+                12,
+                878
+            ],
+            "id": 505642,
+            "title": "Black Panther: Wakanda Forever",
+            "original_language": "en",
+            "original_title": "Black Panther: Wakanda Forever",
+            "overview": "Queen Ramonda, Shuri, M’Baku, Okoye and the Dora Milaje fight to protect their nation from intervening world powers in the wake of King T’Challa’s death.  As the Wakandans strive to embrace their next chapter, the heroes must band together with the help of War Dog Nakia and Everett Ross and forge a new path for the kingdom of Wakanda.",
+            "popularity": 24.4924,
+            "poster_path": "/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
+            "release_date": "2022-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.971,
+            "vote_count": 8102
+        }
+    ],
+    "total_pages": 1001,
+    "total_results": 20001
+}
